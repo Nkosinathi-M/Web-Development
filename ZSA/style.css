@@ -1,0 +1,187 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Bevan", "Poppins", sans-serif;
+}
+
+/* The navigation */
+/* .header{
+    
+} */
+
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .img__logo{
+    height: 50px;
+    width: 200px;
+    border-radius: 3px;
+}
+
+.nav-links{
+    flex: 1;
+    text-align: right;          /*Makes the text to be aligned to right*/
+}
+
+.nav-links ul li{
+    list-style: none;           /*Removes the bullets*/
+    display: inline-block;      /*Makes items to be inline*/
+    padding: 8px 12px;          /*Applies padding to (top-bottom) and (right-left) sides*/
+    position: relative;
+}
+
+.nav-links ul li a{
+    color: #000;
+    text-decoration: none;
+    font: 13px;
+}
+
+._hero-section{
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(245,245,245, 0.7),rgba(245,245,245,0.7)),
+     url(assets/The\ store\ front\ zoom-in.jpg);
+     background-position: center;
+     background-size: cover;
+     position: relative;
+}
+
+.hero-title__subtible{
+    position: absolute;
+    top: 10%;
+    left: 5%;
+}
+
+/* .hero-title{
+    color: #10265B;
+    font-size: 5rem;
+} */
+
+/* .hero-subtitle{
+    position: absolute; 
+    color: #10265B;
+    font-size: 2rem;
+    top: 20%;
+    padding-left: 5%;
+    padding-top: 10%;
+} */
+
+.hero-description{
+    padding-top: 25%;
+    padding-left: 5%;
+}
+
+@keyframes floatIn{
+    from{
+        opacity: 0;
+        tranform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+.hero-title{
+    color:#10265B;
+    font-size: 5rem;
+    opacity: 0;
+    animation: floatIn 1.1s ease-out forwards;
+}
+
+.hero-subtitle{
+    color: #10265B;
+    font-size: 2rem;
+    top: 20%;
+    opacity: 0;
+    animation: floatIn 1.3s ease-out forwards;
+}
+
+
+.hero__buttons{
+    padding: 5%;
+    display: flex;
+}
+
+.btn-explore-hero__buttons{
+    background-color:#12852D;
+    width: 17%;
+    height: 5vh;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 3%;
+}
+
+.btn-get-quote-hero__buttons{
+    background-color:#10265B;
+    width: 17%;
+    height: 5vh;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 3%;
+}
+
+/* ABOUT SECTION */
+.about{
+    width: 100%;
+    /* height: 50vh; */
+}
+
+.about_us-title{
+    margin: 3% 0%;
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.div__about-us{
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    gap: 5%;
+    padding: 0 5% 5% 5%;
+    box-sizing: border-box;
+}
+
+.about-us-image{
+    width: 40%;
+    height: auto;
+    /* margin: 5%; */
+    margin: 0;
+    border-radius: 3px;
+}
+
+.about-us__description{
+    flex: 1;
+    padding-top: 0;
+    text-align: left;
+    margin-right: 0;
+}
+
+.about-us__description-title{
+    margin-bottom: 5%;
+}
+
+.about-us__description-paragraph{
+    font-style: none;
+    font-family:'Courier New', Courier, monospace;
+}
+
+.about-us__description-closing__statement{
+    margin-top: 5%;
+    font-weight: bold;
+}
+
+/* PRODUCTS SECTION */
+.products{
+    width: 100%;
+    padding: 5%;
+    box-sizing: border-box;
+}
